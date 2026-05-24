@@ -1,0 +1,2 @@
+Lab 1 information
+Setting up a new repository, intalling git and the jdk.
